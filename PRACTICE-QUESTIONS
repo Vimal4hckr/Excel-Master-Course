@@ -1,0 +1,390 @@
+# Excel Master Course – Practice Questions
+
+A comprehensive hands-on practice question bank covering Microsoft Excel from beginner to advanced level.
+
+## How to Use This Practice Material
+
+1. Create a new Excel workbook for each exercise.
+2. Enter or download the required dataset.
+3. Perform the tasks using Excel formulas and tools.
+4. Use cell references instead of manually entering calculated results.
+5. Save your completed work for future reference.
+
+---
+
+# 1. Excel Basics and Data Entry
+
+1. Create a workbook with three worksheets named Raw Data, Calculations and Report.
+2. Enter 20 employee records with Employee ID, Name, Department, Salary, Age and City.
+3. Convert the data range into an Excel Table.
+4. Rename the table as EmployeeData.
+5. Apply appropriate formatting to headings.
+6. Change salary values into currency format.
+7. Format dates using DD-MM-YYYY.
+8. Adjust column widths and row heights.
+9. Freeze the top row.
+10. Apply filters to all columns.
+11. Sort employees alphabetically by name.
+12. Sort employees by salary from highest to lowest.
+13. Highlight salaries greater than ₹40,000.
+14. Create a dropdown list for Department.
+15. Find and remove duplicate Employee IDs.
+
+# 2. Basic Excel Formulas
+
+Use an employee or sales dataset.
+
+1. Calculate the total salary using SUM.
+2. Calculate the average salary using AVERAGE.
+3. Find the highest salary using MAX.
+4. Find the lowest salary using MIN.
+5. Count numeric salary entries using COUNT.
+6. Count employee names using COUNTA.
+7. Count empty cells using COUNTBLANK.
+8. Round salary values using ROUND.
+9. Round values upward using ROUNDUP.
+10. Round values downward using ROUNDDOWN.
+11. Calculate the absolute difference using ABS.
+12. Find the remainder using MOD.
+13. Multiply two columns using PRODUCT.
+14. Calculate the square of a number using POWER.
+15. Calculate the square root using SQRT.
+16. Calculate total sales using SUMPRODUCT.
+17. Calculate percentage contribution of each employee's salary to total salary.
+18. Use absolute cell references to calculate tax.
+19. Compare relative and absolute references.
+20. Calculate the total, average, maximum and minimum values in a summary table.
+
+# 3. Logical Functions
+
+1. Use IF to identify employees earning above ₹30,000.
+2. Display Pass if marks are 50 or above; otherwise display Fail.
+3. Use nested IF to assign grades.
+4. Use IFS to classify salary into Low, Medium and High.
+5. Use AND to check whether salary is above ₹30,000 and age is below 30.
+6. Use OR to identify employees belonging to IT or HR.
+7. Use NOT to reverse a logical condition.
+8. Use IFERROR to handle division errors.
+9. Use IFNA to display Not Found for missing lookup values.
+10. Use SWITCH to assign department labels.
+11. Use CHOOSE to select a month based on its number.
+12. Use XOR to check whether exactly one condition is TRUE.
+13. Use ISBLANK to identify missing employee details.
+14. Use ISNUMBER to check numeric values.
+15. Combine IF, AND and OR in a single formula.
+
+# 4. Lookup and Reference Functions
+
+1. Use VLOOKUP to retrieve employee salary using Employee ID.
+2. Use VLOOKUP to retrieve employee department.
+3. Use HLOOKUP to retrieve information from a horizontal table.
+4. Use XLOOKUP to retrieve employee names.
+5. Use XLOOKUP to retrieve employee salaries.
+6. Display Not Found when an Employee ID does not exist.
+7. Use MATCH to identify the position of an employee.
+8. Use INDEX to retrieve a value from a specified position.
+9. Combine INDEX and MATCH to retrieve employee salary.
+10. Use INDEX-MATCH to perform a left-side lookup.
+11. Use XMATCH to find an employee's position.
+12. Use INDIRECT to create dynamic cell references.
+13. Use ADDRESS to generate cell addresses.
+14. Use ROW and COLUMN to identify cell positions.
+15. Use ROWS and COLUMNS to count rows and columns.
+16. Use TRANSPOSE to convert rows into columns.
+17. Compare VLOOKUP and XLOOKUP.
+18. Create an employee search form using Employee ID.
+
+# 5. Text Functions
+
+1. Extract the first three characters using LEFT.
+2. Extract the last four characters using RIGHT.
+3. Extract characters from the middle using MID.
+4. Count characters using LEN.
+5. Remove extra spaces using TRIM.
+6. Convert text to uppercase using UPPER.
+7. Convert text to lowercase using LOWER.
+8. Capitalise each word using PROPER.
+9. Join first and last names using CONCAT.
+10. Join multiple cells using TEXTJOIN.
+11. Replace specific text using SUBSTITUTE.
+12. Replace characters by position using REPLACE.
+13. Find character positions using FIND.
+14. Search for text using SEARCH.
+15. Format dates as readable text using TEXT.
+16. Extract the domain from an email address.
+17. Separate full names into first and last names.
+18. Clean inconsistent employee names.
+
+# 6. Date and Time Functions
+
+1. Display the current date using TODAY.
+2. Display the current date and time using NOW.
+3. Extract the year using YEAR.
+4. Extract the month using MONTH.
+5. Extract the day using DAY.
+6. Find the weekday using WEEKDAY.
+7. Find the week number using WEEKNUM.
+8. Create dates using DATE.
+9. Calculate the difference between two dates.
+10. Calculate employee experience using DATEDIF.
+11. Find the last day of a month using EOMONTH.
+12. Add three months using EDATE.
+13. Calculate working days using NETWORKDAYS.
+14. Format dates using TEXT.
+15. Identify employees who joined more than one year ago.
+
+# 7. Statistical and Conditional Functions
+
+1. Count employees in IT using COUNTIF.
+2. Count employees in IT earning above ₹30,000 using COUNTIFS.
+3. Calculate total IT department salary using SUMIF.
+4. Calculate total salary for employees in IT earning above ₹30,000 using SUMIFS.
+5. Calculate average salary by department using AVERAGEIF.
+6. Calculate average salary with multiple conditions using AVERAGEIFS.
+7. Find the median salary using MEDIAN.
+8. Find the most frequently occurring value using MODE.SNGL.
+9. Calculate standard deviation using STDEV.S.
+10. Calculate variance using VAR.S.
+11. Rank employees by salary using RANK.EQ.
+12. Find the third-highest salary using LARGE.
+13. Find the third-lowest salary using SMALL.
+14. Calculate the 90th percentile using PERCENTILE.INC.
+15. Calculate correlation between two numeric columns using CORREL.
+16. Use FREQUENCY to group salaries into ranges.
+17. Compare SUM, SUMIF and SUMIFS.
+18. Create a department-wise salary summary.
+
+# 8. Sorting, Filtering and Data Cleaning
+
+1. Sort employee records alphabetically.
+2. Sort salaries from highest to lowest.
+3. Sort employees by department and salary.
+4. Filter employees earning above ₹40,000.
+5. Filter employees belonging to Chennai.
+6. Identify blank employee records.
+7. Identify duplicate Employee IDs.
+8. Remove duplicate records.
+9. Standardise department names.
+10. Convert numbers stored as text into numeric values.
+11. Convert text dates into actual dates.
+12. Split full names using Text to Columns.
+13. Create dropdown lists using Data Validation.
+14. Restrict salary entries to positive numbers.
+15. Highlight duplicate values using Conditional Formatting.
+
+# 9. Pivot Tables and Pivot Charts
+
+1. Create a PivotTable showing total salary by department.
+2. Calculate average salary by department.
+3. Count employees in each department.
+4. Show employee count by city.
+5. Calculate total sales by region.
+6. Calculate total sales by product.
+7. Group sales by month.
+8. Display sales by salesperson.
+9. Sort regions by total sales.
+10. Display the percentage contribution of each department.
+11. Add department as a report filter.
+12. Insert slicers for department and city.
+13. Insert a timeline for date-based analysis.
+14. Create a PivotChart for department-wise salary.
+15. Create a PivotChart for monthly sales.
+16. Refresh a PivotTable after adding new records.
+17. Create multiple PivotTables from the same dataset.
+18. Connect slicers to multiple PivotTables.
+
+# 10. Advanced Excel
+
+1. Use FILTER to display employees from IT.
+2. Use FILTER to display salaries above ₹40,000.
+3. Use SORT to arrange employee names alphabetically.
+4. Use SORTBY to sort employees by salary.
+5. Use UNIQUE to generate a unique department list.
+6. Use SEQUENCE to generate serial numbers from 1 to 100.
+7. Combine FILTER and SORT.
+8. Combine UNIQUE and SORT.
+9. Create dynamic dependent dropdowns using INDIRECT.
+10. Import multiple CSV files using Power Query.
+11. Combine 12 monthly CSV files using Power Query.
+12. Merge two tables using Power Query.
+13. Remove duplicates using Power Query.
+14. Clean extra spaces using Power Query.
+15. Change data types using Power Query.
+16. Use Goal Seek to find the sales quantity needed to reach a target.
+17. Use Scenario Manager to compare different business situations.
+18. Create a one-variable Data Table.
+19. Create a custom function using LAMBDA.
+20. Record and execute a macro.
+
+# 11. Dashboard Design
+
+Use a sales dataset to create an interactive dashboard.
+
+1. Display total sales as a KPI card.
+2. Display total orders as a KPI card.
+3. Display total units sold as a KPI card.
+4. Display average order value as a KPI card.
+5. Create a monthly sales trend chart.
+6. Create a regional sales comparison chart.
+7. Create a product-wise sales chart.
+8. Create a category contribution doughnut chart.
+9. Add slicers for Region and Product.
+10. Add a timeline for Order Date.
+11. Connect slicers to relevant PivotTables.
+12. Highlight the highest-performing region.
+13. Identify the best-selling product.
+14. Apply consistent colours and formatting.
+15. Build a complete one-page interactive dashboard.
+
+# 12. Real-World Mini Projects
+
+## Project 1: Student Performance Tracker
+
+Dataset columns:
+
+Student ID, Student Name, Department, Subject 1, Subject 2, Subject 3, Attendance.
+
+Tasks:
+
+1. Calculate total marks.
+2. Calculate average marks.
+3. Calculate percentage.
+4. Assign grades using IF or IFS.
+5. Identify Pass and Fail students.
+6. Calculate attendance percentage.
+7. Rank students.
+8. Create a department-wise PivotTable.
+9. Create a student performance dashboard.
+
+## Project 2: Employee Payroll Management
+
+Dataset columns:
+
+Employee ID, Name, Department, Basic Salary, HRA, Allowance, Deduction.
+
+Tasks:
+
+1. Calculate HRA amount.
+2. Calculate gross salary.
+3. Calculate total deductions.
+4. Calculate net salary.
+5. Retrieve department information using lookup functions.
+6. Calculate department-wise payroll.
+7. Identify the highest-paid employee.
+8. Create a payroll dashboard.
+
+## Project 3: Sales Performance Dashboard
+
+Dataset columns:
+
+Order ID, Order Date, Region, Salesperson, Product, Category, Units, Unit Price, Discount.
+
+Tasks:
+
+1. Calculate gross sales.
+2. Calculate discount amount.
+3. Calculate net sales.
+4. Calculate total sales by region.
+5. Calculate product-wise sales.
+6. Calculate monthly sales.
+7. Identify the top five orders.
+8. Create PivotTables.
+9. Create PivotCharts.
+10. Add slicers and timelines.
+11. Build an interactive sales dashboard.
+
+## Project 4: Expense Management System
+
+Dataset columns:
+
+Date, Category, Description, Budget, Actual Expense, Payment Mode.
+
+Tasks:
+
+1. Calculate budget variance.
+2. Calculate variance percentage.
+3. Identify expenses exceeding budget.
+4. Calculate category-wise expenses.
+5. Calculate monthly expenses.
+6. Use SUMIFS for category-wise analysis.
+7. Create category dropdowns.
+8. Build an expense dashboard.
+
+## Project 5: HR Attendance Management
+
+Dataset columns:
+
+Employee ID, Name, Department, Date, Attendance Status.
+
+Tasks:
+
+1. Count Present days.
+2. Count Absent days.
+3. Count Leave days.
+4. Calculate attendance percentage.
+5. Identify employees below 75% attendance.
+6. Create department-wise attendance summaries.
+7. Create monthly attendance reports.
+8. Build an HR attendance dashboard.
+
+# 13. Excel Errors and Troubleshooting
+
+Identify the cause and correct each situation.
+
+1. #DIV/0! error.
+2. #N/A error in VLOOKUP.
+3. #VALUE! error.
+4. #REF! error.
+5. #NAME? error.
+6. #NUM! error.
+7. #SPILL! error.
+8. SUM returning zero unexpectedly.
+9. Dates displayed as numbers.
+10. Formulas not updating automatically.
+11. Incorrect percentage calculations.
+12. PivotTables not refreshing.
+13. Lookup returning incorrect records.
+14. Circular reference errors.
+15. Incorrect results caused by relative references.
+
+# 14. Final Excel Skill Challenge
+
+Take a business dataset containing at least 100 records.
+
+Complete the following tasks:
+
+1. Clean and format the dataset.
+2. Convert the dataset into an Excel Table.
+3. Create calculated columns.
+4. Apply at least five Excel formulas.
+5. Use logical functions.
+6. Use lookup functions.
+7. Apply text and date functions.
+8. Create conditional summaries using SUMIFS and COUNTIFS.
+9. Create PivotTables.
+10. Create at least three charts.
+11. Add slicers and dropdown filters.
+12. Build a dashboard with four KPI cards.
+13. Identify five important business insights.
+14. Make the report refreshable when new data is added.
+
+---
+
+## Completion Checklist
+
+- [ ] Excel Basics and Data Entry
+- [ ] Basic Formulas
+- [ ] Logical Functions
+- [ ] Lookup Functions
+- [ ] Text Functions
+- [ ] Date and Time Functions
+- [ ] Statistical Functions
+- [ ] Data Cleaning
+- [ ] Pivot Tables and Pivot Charts
+- [ ] Advanced Excel
+- [ ] Dashboard Design
+- [ ] Real-World Projects
+- [ ] Error Troubleshooting
+- [ ] Final Skill Challenge
+
+**Learning Outcome:** Students should be able to work with raw datasets, perform calculations, analyse business data, create reports and build interactive Excel dashboards.
