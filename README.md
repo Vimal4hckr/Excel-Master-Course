@@ -51,9 +51,6 @@ No previous Excel experience is required.
 ## Final Outcome
 You should be able to turn raw data into a clear report on your own.
 
-## Credits
-Topic outline based on the *Excel Mastery Starter Pack* by @codes.rahul. Course layout inspired by Vimal4hckr's Git + GitHub Master Course. Get codes.rahul's permission before publishing or selling this material.
-
 ---
 
 **Start learning:** open [Module 01](01-Introduction-to-Excel/README.md).
